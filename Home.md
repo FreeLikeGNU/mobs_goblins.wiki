@@ -41,3 +41,12 @@ Welcome to the mobs_goblins wiki!
 
 * Fungal Goblin
  * grows glowing fungus on mossycobble
+
+## Other TODO tasks:
+* cleanup codebase, parametric spawning/attributes of goblins
+* goblin related creatures and flora
+* better sounds
+* model and animation improvements 
+* rework texture maps
+* goblin armor and wielding
+* goblins acting as groups
