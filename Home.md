@@ -63,4 +63,6 @@ Welcome to the mobs_goblins wiki!
 * goblins acting as groups
  * goblins should call for backup, run from player to goblin groups for ambush, build out lairs etc...
 * goblins creating traps 
- * nasty things triggered only by player (long drops, explosives, sprung spikes, etc)
+ * nasty things triggered only by player (short drops, explosives, sprung spikes, etc)
+* goblins stealing things from players that are snuck up upon.
+ * some goblins should be good at staying behind the player and attempt to steal something (there should be some way to clue players that this is about to happen)
