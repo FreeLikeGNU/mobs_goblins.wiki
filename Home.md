@@ -44,9 +44,23 @@ Welcome to the mobs_goblins wiki!
 
 ## Other TODO tasks:
 * cleanup codebase, parametric spawning/attributes of goblins
+ * currently the goblins lua is large and cludgy.  Idealy there will be one mobs_goblins:goblin mob registered, but it will take on appearance and attributes based on environmental factors where it is spawned.
+ * a goblin_type parameter needs to be implemented 
 * goblin related creatures and flora
+ * goblins that are comfortable (near a fair amount of mossycobble, well underground -50 or so) should cultivate foods that goblins like, mushrooms, molepigs, beefworms.   
+ * There should be some pesky creatures such as large spiders, large cave rats, werechickens etc.
+* goblin waterways/sewers underground
 * better sounds
-* model and animation improvements 
+ * current pig sounds for goblins are sad.  Adventuretest game has good soundfx for goblins :smile: 
+* model and animation improvements
+ * Current model is ok, but stands a bit to straight
+ * Model should be made for armor texture application
+ * Animation could be more goblin like (sulking, shifty, sniffing about, sneaking, goblin dancings etc) and less player-like
 * rework texture maps
+ * I've run out of space using the current texture map based on player.  A refactor and larger texturemap may be needed.
 * goblin armor and wielding
+ * duh!  goblins should be able to have some kind of rudimentary armor and weapons shown as they appear. Also wield tools during construction.
 * goblins acting as groups
+ * goblins should call for backup, run from player to goblin groups for ambush, build out lairs etc...
+*goblins creating traps 
+ * nasty things triggered only by player (long drops, explosives, sprung spikes, etc)
