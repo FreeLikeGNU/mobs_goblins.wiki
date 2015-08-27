@@ -62,5 +62,5 @@ Welcome to the mobs_goblins wiki!
  * duh!  goblins should be able to have some kind of rudimentary armor and weapons shown as they appear. Also wield tools during construction.
 * goblins acting as groups
  * goblins should call for backup, run from player to goblin groups for ambush, build out lairs etc...
-*goblins creating traps 
+* goblins creating traps 
  * nasty things triggered only by player (long drops, explosives, sprung spikes, etc)
