@@ -1,5 +1,3 @@
-Welcome to the mobs_goblins wiki!
-
 # Goblins
 ## Existing Goblins:
 * Cobble Goblin
