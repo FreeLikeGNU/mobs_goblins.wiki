@@ -2,10 +2,12 @@
 by FreeLikeGNU https://forum.minetest.net/viewtopic.php?f=9&t=13004 https://github.com/FreeLikeGNU/mobs_goblins
 based on MOBS-MOD by PilzAdam, KrupnovPavel, Zeg9, TenPlus1 https://forum.minetest.net/viewtopic.php?f=9&t=9917
 
-This mod adds several Goblins to Minetest that should spawn near ore deposits or lairs underground.
+This mod adds several Goblins to Minetest that should spawn near ore deposits or lairs underground (below 1).
 ## Existing Goblins:
+
 * Digger Goblin
- * spawns near group:stone and converts stone to mossycobble
+ * spawns near group:stone and converts stone to air
+ * steals torches
  * Non-aggressive unless punched
 
 * Cobble Goblin
