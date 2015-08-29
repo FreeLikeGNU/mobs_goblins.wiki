@@ -57,8 +57,8 @@ This mod adds several Goblins to Minetest that should spawn near ore deposits or
  * goblins that are comfortable (near a fair amount of mossycobble, well underground -50 or so) should cultivate foods that goblins like, mushrooms, molepigs, beefworms.   
  * There should be some pesky creatures such as large spiders, large cave rats, werechickens etc.
 * goblin waterways/sewers underground
-* better sounds
- * current pig sounds for goblins are sad.  Adventuretest game has good soundfx for goblins :smile: 
+* better sounds - COMPLETED
+ * current pig sounds for goblins are sad.  Adventuretest game has good soundfx for goblins :smile:  
 * model and animation improvements
  * Current model is ok, but stands a bit to straight
  * Model should be made for armor texture application
